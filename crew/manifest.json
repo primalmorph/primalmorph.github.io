@@ -3,7 +3,7 @@
   "short_name": "프라이멀모프 크루",
   "description": "프라이멀모프 크루 포털 — 개체관리리스트·허스번드리·코칭 CRM·위탁·계약서.",
   "lang": "ko",
-  "start_url": "/primalmorph/crew/",
+  "start_url": "/crew/",
   "display": "standalone",
   "theme_color": "#0A100C",
   "background_color": "#0A100C",

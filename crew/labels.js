@@ -8,7 +8,7 @@
 (function () {
   "use strict";
 
-  var SITE = "https://conellion.github.io/primalmorph";
+  var SITE = "https://primalmorph.github.io";
   var G_URL = SITE + "/g/?id=";
 
   var PRESETS = [

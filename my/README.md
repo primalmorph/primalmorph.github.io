@@ -1,6 +1,6 @@
 # /my/ — 프라이멀모프 내 개체함
 
-- 라이브: <https://conellion.github.io/primalmorph/my/>
+- 라이브: <https://primalmorph.github.io/my/>
 - 소스: `my/src/app.js` → `my/dist/app.min.js` (`python3 my/build.py` 로 빌드)
 - 서버: 프라이멀모프 Apps Script 웹앱(`conellion@gmail.com` 소유)의 `My.gs`
 - 설정: `my/config.js` 의 `API`(웹앱 /exec) · `GOOGLE_CLIENT_ID`(OAuth 웹 클라이언트)

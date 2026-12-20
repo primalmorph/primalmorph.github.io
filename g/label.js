@@ -7,7 +7,7 @@
 (function () {
   "use strict";
 
-  var SITE = "https://conellion.github.io/primalmorph";
+  var SITE = "https://primalmorph.github.io";
 
   var PRESETS = [
     { id: "n3", name: "3 inch", w: 76, h: 76, style: "panel", note: "Large · 76×76mm" },

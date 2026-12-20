@@ -415,7 +415,7 @@
 
   /* 일반 브라우저(폰 카메라로 QR 스캔 → 크롬)에서 크루 앱으로 넘기는 딥링크 */
   var APP_PACKAGE = "com.primalmorph.crew";
-  var APP_HOST_SAFE = /^primalmorph-official\.github\.io$/;
+  var APP_HOST_SAFE = /^(primalmorph\.github\.io|primalmorph-official\.github\.io)$/;
 
   function isAndroid() {
     try { return /Android/i.test(String(navigator.userAgent || "")); } catch (e) { return false; }

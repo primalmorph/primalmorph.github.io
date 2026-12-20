@@ -12,7 +12,7 @@
   var CFG = window.GD_MY_CONFIG || {};
   var API = String(CFG.API || '');
   var CLIENT = String(CFG.GOOGLE_CLIENT_ID || '');
-  var SITE = String(CFG.SITE || 'https://conellion.github.io/primalmorph');
+  var SITE = String(CFG.SITE || 'https://primalmorph.github.io');
   var LS = 'gd_my_auth_v1';
 
   var TYPES = [

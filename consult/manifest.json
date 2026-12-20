@@ -3,7 +3,7 @@
   "short_name": "프라이멀모프 상담",
   "description": "프라이멀모프 상담 — 분양상담 · 협업제안.",
   "lang": "ko",
-  "start_url": "/primalmorph/consult/",
+  "start_url": "/consult/",
   "display": "standalone",
   "theme_color": "#0A100C",
   "background_color": "#FBF7EE",
