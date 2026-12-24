@@ -301,7 +301,9 @@
   .sheet-foot.ed-foot .btn{padding:13px 10px;font-size:13.5px}
   .sheet-foot.ed-foot #edCancel{flex:0 0 64px}
   .sheet-foot.ed-foot #edLabel{flex:0 0 auto}
+  .sheet-foot.ed-foot #edShare{flex:0 0 auto}
   .sheet-foot.ed-foot #edFeedle{flex:1 1 0;background:#EEF4FF;border-color:#BFD4F5;color:#1F5FBF}
+  @media(max-width:420px){ .sheet-foot.ed-foot #edFeedle{flex:1 1 100%} }
   .sheet-foot.ed-foot #edSave{flex:1 1 100%;padding:14px 16px;font-size:15px;font-weight:800}
   @media(max-width:370px){.sheet-foot.ed-foot .btn{font-size:12.5px;padding-left:6px;padding-right:6px}}
   .stamp{margin-top:14px;font-size:11px;color:var(--gray-400);border-top:1px dashed var(--line);padding-top:10px}
@@ -396,7 +398,7 @@
 
 </style>
 <link rel="stylesheet" href="../assets/seminarium.css?v=20261220d">
-<link rel="stylesheet" href="../assets/crew_extras.css?v=20261220c">
+<link rel="stylesheet" href="../assets/crew_extras.css?v=20261224a">
 </head>
 <body class="p-crew">
 <script src="../assets/i18n.js?v=20261221b"></script>
@@ -881,6 +883,7 @@
   <div class="sheet-foot ed-foot">
     <button class="btn btn-ghost" id="edCancel" type="button">Close</button>
     <button class="btn btn-ghost" id="edLabel" type="button">🏷️ Label</button>
+    <button class="btn btn-ghost" id="edShare" type="button"><span aria-hidden="true">📤</span> <span>Share</span></button>
     <button class="btn btn-ghost" id="edFeedle" type="button">🦎 List on Feedle</button>
     <button class="btn btn-primary" id="edSave">Save</button>
   </div>
@@ -1267,7 +1270,14 @@ function renderCards() {
     const pill = st ? '<span class="pill ' + st.cls + '">' + st.label + '</span>' : '<span class="pill p-none">Unset</span>';
     const meta = [it.morph, it.sex, it.size].filter(Boolean).join(' · ');
     const parents = (it.sire || it.dam) ? (it.sire || '?') + ' × ' + (it.dam || '?') : '';
-    return '<button class="card" data-i="' + i + '">' +
+    /* 대표 실물 사진 썸네일 (라벨 사진 제외 — GX.thumbFor) */
+    const thumb = (window.GX && GX.thumbFor) ? GX.thumbFor(it) : '';
+    const thumbHtml = thumb
+      ? '<span class="card-thumb" aria-hidden="true"><img src="' + esc(thumb) + '" alt="" loading="lazy" decoding="async" ' +
+          'onerror="this.parentNode.classList.add(\'empty\');this.remove();"></span>'
+      : '<span class="card-thumb empty" aria-hidden="true"><span class="em">🦎</span></span>';
+    return '<button class="card" data-i="' + i + '">' + thumbHtml +
+      '<span class="card-main">' +
       '<div class="card-top"><div style="min-width:0;flex:1">' +
         '<div class="card-nm">' + esc(it.name || '(Untitled)') + '</div>' +
         '<div class="card-sub">' + esc(meta || it.group || '—') + '</div></div>' + pill + '</div>' +
@@ -1277,7 +1287,7 @@ function renderCards() {
       '<div class="card-foot"><span class="src' + (it.source === 'hatch' ? ' hatch' : '') + '">' + (it.source === 'hatch' ? 'Hatch' : 'Collection') + '</span>' +
         (it.borned ? '<span>' + esc(it.borned) + '</span>' : '') + '<span class="sp"></span>' +
         (it.updatedBy ? '<span>' + esc(it.updatedBy) + ' · ' + esc(String(it.updatedAt).slice(5, 16)) + '</span>' : '') +
-      '</div></button>';
+      '</div></span></button>';
   }).join('');
   $('moreWrap').hidden = state.items.length >= state.total;
 }
@@ -1805,8 +1815,9 @@ $('apiSave').addEventListener('click', () => {
 <div id="printArea"></div>
 <style id="printStyle"></style>
 <script>window.GX_LANG='en';</script>
+<script src="../assets/pm_share.js?v=20261224a"></script>
 <script src="../assets/crew_lineage.js?v=20261220a"></script>
-<script src="../assets/crew_extras.js?v=20261220i"></script>
+<script src="../assets/crew_extras.js?v=20261224a"></script>
 <script src="labels.js?v=20261207b"></script>
 <script src="nemonic.js?v=20261207d"></script>
 </body>

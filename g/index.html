@@ -585,6 +585,7 @@
 </footer>
 
 <script src="../crew/qr.js"></script>
+<script src="../assets/pm_share.js?v=20261224a"></script>
 <script src="care.js?v=20261207c"></script>
 <script src="label.js?v=20261207g"></script>
 <script src="../crew/nemonic.js?v=20261207d"></script>
@@ -1019,6 +1020,7 @@
       acts.push('<a class="g-btn g-btn--ghost" href="tel:01081036240">Call the Seminarium</a>');
       $('gNote').textContent = p.sellingNote || 'Not currently available. Enquire for a similar line.';
     }
+    acts.push('<button type="button" class="g-btn g-btn--ghost" id="btnShare">📤 ' + (gIsEn() ? 'Share' : '공유하기') + '</button>');
     $('gActions').innerHTML = acts.join('');
 
     $('loading').hidden = true;
@@ -1127,6 +1129,35 @@
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-goto]');
     if (b) { e.preventDefault(); openTab(b.getAttribute('data-goto')); }
+  });
+
+  /* ---------------- 공유 (PMShare) — 고객 공개 필드만 · 라벨 사진 제외 ---------------- */
+  function openShare() {
+    var p = state.pub;
+    if (!p || !window.PMShare || state.type === 'c') return;
+    var code = p.code || CODE;
+    var prof = spotProfileFor(code) || null;
+    var adult = prof ? (String(prof.size_class || '').trim().toLowerCase() === 'adult' || prof.size_class === '성체') : (String(p.size || '').toLowerCase() === 'adult');
+    window.PMShare.open({
+      code: code, name: code,
+      morph: p.morph || '', color: p.color || '',
+      sex: p.sex || '', size: p.size || '', borned: p.borned || '', weight: p.weight,
+      number: p.number || '',
+      price: (p.available && Number(p.price) > 0) ? Number(p.price) : null,
+      photos: publicGallery(p),
+      spot: prof ? {
+        current: prof.current_score,
+        potential: adult ? null : prof.potential_score,
+        adult: adult,
+        ratings: prof.ratings || null,
+        commentKo: prof.expert_comment || '',
+        commentEn: prof.expert_comment_en || ''
+      } : null
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t && t.closest && t.closest('#btnShare')) { e.preventDefault(); openShare(); }
   });
 
   function applyTabParam() {

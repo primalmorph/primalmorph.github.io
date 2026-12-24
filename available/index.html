@@ -407,7 +407,7 @@
   .av-modal-price{font-family:var(--font-num);font-size:22px;font-weight:700;letter-spacing:-.01em;color:var(--amber-gold-2);line-height:1.2;font-variant-numeric:tabular-nums}
   .av-modal-price.tbd{font-family:var(--font-num);font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ivory-3);padding:5px 10px;border:1px dashed rgba(244,237,221,.28);border-radius:999px}
   .av-modal-acts{display:flex;flex-wrap:wrap;gap:8px}
-  .av-modal-acts a{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:46px;padding:0 16px;border-radius:12px;font-family:var(--font-num);font-size:13px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+  .av-modal-acts a,.av-modal-acts button{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:46px;padding:0 16px;border-radius:12px;font-family:var(--font-num);font-size:13px;font-weight:600;letter-spacing:-.01em;line-height:1.2;cursor:pointer}
   .av-modal-acts .p{background:linear-gradient(158deg,#F2AA5F,#D9812F);color:#17100A;border:1px solid rgba(240,178,104,.55)}
   .av-modal-acts .g{border:1px solid rgba(244,237,221,.24);color:var(--ivory);background:rgba(244,237,221,.04)}
   .av-modal-acts .g:hover{background:rgba(244,237,221,.09)}
@@ -417,7 +417,7 @@
     .av-modal-body{padding:16px 16px 20px}
     .av-modal-breeder-txt{font-size:12.5px;line-height:1.82}
     .av-modal-acts{width:100%}
-    .av-modal-acts a{flex:1 1 auto}
+    .av-modal-acts a,.av-modal-acts button{flex:1 1 auto}
   }
 
   /* footer tweaks (same .sf block as other pages) */
@@ -568,6 +568,8 @@
   </div>
 </div>
 
+<script src="../assets/pm_qr.js?v=20261224a"></script>
+<script src="../assets/pm_share.js?v=20261224a"></script>
 <script>
 (function () {
   "use strict";
@@ -905,7 +907,8 @@
     'ph_8563d69c5eae',  /* 매직×홍삼 251003 라벨 (TROPICALRIUM) — 2026-12-24 */
     'ph_3b3c5cca3a99',  /* 매직×홍삼 260112 라벨 (TROPICALRIUM) — 2026-12-24 */
     'ph_170a1272aced',  /* 매직×도트 250818 라벨 (TROPICALRIUM) — 2026-12-24 */
-    'ph_a9a2840c1b48'   /* 매직×MA 251114 라벨 (TROPICALRIUM) — 2026-12-24 */
+    'ph_a9a2840c1b48',  /* 매직×MA 251114 라벨 (TROPICALRIUM) — 2026-12-24 */
+    'ph_7bcafb52a757'   /* 담화.10 라벨 (브리더명 포함) — 고객 공개 제외 */
   ];
   function isBlockedPhoto(url) {
     var s = String(url || '').toLowerCase();
@@ -1214,12 +1217,42 @@
         '<div class="av-modal-foot">' + price +
           '<div class="av-modal-acts">' +
             '<a class="p" href="' + consultHref(it) + '">' + esc(L('분양 상담', 'Enquire')) + '</a>' +
+            '<button type="button" class="g" id="avmShare" data-avshare>📤 ' + esc(L('공유하기', 'Share')) + '</button>' +
             '<a class="g" href="' + detailHref(it) + '">' + esc(L('프로필·혈통 전체 보기 →', 'Full profile & lineage →')) + '</a>' +
             feedle +
           '</div>' +
         '</div>' +
       '</div>';
   }
+  /* ---------------- 공유 (PMShare) — 고객 공개 필드만 · 라벨 사진 제외 ---------------- */
+  function shareDataFor(it) {
+    if (!it) return null;
+    var p = it._spot || null;
+    var gal = galleryFor(it);
+    var adult = p ? isAdultProfile(p, it) : false;
+    return {
+      code: it.code || '', name: it.code || '',
+      morph: it.morph || '', color: it.color || '',
+      sex: it.sex || '', size: it.size || '', borned: it.borned || '', weight: it.weight,
+      number: it.number || '',
+      price: (Number(it.price) > 0 ? Number(it.price) : null),
+      photos: gal,
+      spot: p ? {
+        current: score20(p.current_score),
+        potential: adult ? null : score20(p.potential_score),
+        adult: adult,
+        ratings: p.ratings || null,
+        commentKo: p.expert_comment || '',
+        commentEn: p.expert_comment_en || ''
+      } : null
+    };
+  }
+  function openShare(code) {
+    var it = findItem(code) || findItem(modalState.code);
+    if (!it || !window.PMShare) return;
+    window.PMShare.open(shareDataFor(it));
+  }
+
   function openModal(code) {
     var it = findItem(code);
     if (!it) return;
@@ -1429,6 +1462,7 @@
   });
   $('avModal').addEventListener('click', function (e) {
     var t = e.target;
+    if (t && t.closest && t.closest('[data-avshare]')) { e.preventDefault(); openShare(modalState.code); return; }
     if (t && t.closest && t.closest('[data-av-close]')) { closeModal(); return; }
     var mn = t && t.closest ? t.closest('[data-mnav]') : null;
     if (mn) { setModalPhoto(MGAL.idx + Number(mn.getAttribute('data-mnav'))); return; }

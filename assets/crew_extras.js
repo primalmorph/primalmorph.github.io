@@ -156,6 +156,42 @@
     return [];
   }
 
+  /* 라벨 사진(트로피컬리움 로고·브리더 라벨·부모 콜라주 등)은 공개 공유·썸네일에 쓰지 않는다 */
+  function isLabelPhoto(p) {
+    if (!p) return true;
+    if (window.PMShare && window.PMShare.isBlockedPhoto) {
+      if (window.PMShare.isBlockedPhoto(p.id)) return true;
+      if (window.PMShare.isBlockedPhoto(p.src)) return true;
+    }
+    var m = String(p.memo || '');
+    if (/^\s*라벨/.test(m)) return true;
+    if (/tropicalrium/i.test(m)) return true;
+    if (/브리더명|공개 제외|공개 차단/.test(m)) return true;
+    return false;
+  }
+  /* 개체관리리스트 카드 썸네일 — 라벨·부모 사진을 제외한 첫 실물 사진 (없으면 스팟 프로필 갤러리) */
+  function thumbFor(it) {
+    if (!it || !GX.data) return '';
+    var nid = resolveNodeId(it.name);
+    var ps = photosForName(it.name, nid) || [];
+    for (var i = 0; i < ps.length; i++) {
+      var p = ps[i];
+      if (isLabelPhoto(p)) continue;
+      if (/^\s*부모/.test(String(p.memo || ''))) continue;
+      if (p.src) return p.src;
+    }
+    var sp = spotFor(it);
+    if (sp && Array.isArray(sp.gallery)) {
+      for (var j = 0; j < sp.gallery.length; j++) {
+        var u = sp.gallery[j];
+        if (!u) continue;
+        if (window.PMShare && window.PMShare.isBlockedPhoto && window.PMShare.isBlockedPhoto(u)) continue;
+        return u;
+      }
+    }
+    return '';
+  }
+
   function spotFor(it) {
     if (!GX.spots) return null;
     var k = norm(it.name);
@@ -860,6 +896,44 @@
     box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
 
+  /* ---------- 개체 공유 (PMShare) — 고객 공개 필드만 · 라벨 사진/내부 코멘트/예상가치 제외 ---------- */
+  function shareDataForCrew(it) {
+    if (!it || !window.PMShare) return null;
+    var nid = resolveNodeId(it.name);
+    var ps = photosForName(it.name, nid) || [];
+    var photos = [];
+    for (var i = 0; i < ps.length; i++) {
+      if (isLabelPhoto(ps[i])) continue;
+      if (ps[i].src) photos.push(ps[i].src);
+    }
+    var sp = spotFor(it);
+    if (!photos.length && sp && Array.isArray(sp.gallery)) photos = sp.gallery.slice();
+    var sizeRaw = String((sp && sp.size_class) || it.size || '').trim().toLowerCase();
+    var adult = sizeRaw === 'adult' || sizeRaw === '성체';
+    return {
+      code: it.name || '', name: it.name || '',
+      morph: it.morph || '', color: it.color || '',
+      sex: it.sex || '', size: it.size || '', borned: it.borned || '', weight: it.weight,
+      number: it.no || '',
+      price: (String(it.status || '').toLowerCase() === 'available' && Number(it.price) > 0) ? Number(it.price) : null,
+      photos: photos,
+      spot: sp ? {
+        current: score20(sp.current_score),
+        potential: adult ? null : score20(sp.potential_score),
+        adult: adult,
+        ratings: sp.ratings || null,
+        commentKo: sp.expert_comment || '',
+        commentEn: sp.expert_comment_en || ''
+      } : null
+    };
+  }
+  function openShareFor(it) {
+    if (!window.PMShare) { toast('Share is not available.', 'err'); return; }
+    var data = shareDataForCrew(it);
+    if (!data) return;
+    window.PMShare.open(data);
+  }
+
   /* ---------- 상세 시트 진입 시 ---------- */
   function onSheet(it) {
     GX.sheetItem = it;
@@ -944,6 +1018,8 @@
     ensureLineageDom();
     var dEl = document.getElementById('edParents');
     if (dEl) dEl.addEventListener('click', onParentsClick);
+    var shBtn = document.getElementById('edShare');
+    if (shBtn) shBtn.addEventListener('click', function () { openShareFor(GX.sheetItem); });
     Promise.all([
       fetch('../assets/crew_data.json?v=20261220d').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
       fetch('../assets/spot_profiles.json?v=20261220g').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
@@ -977,7 +1053,7 @@
 
   window.GX = {
     onSheet: onSheet, openLineage: openLineage, closeLineage: closeLineage, valueLineFor: valueLineFor,
-    openCrewByName: openCrewByName, _state: GX
+    openCrewByName: openCrewByName, thumbFor: thumbFor, openShare: function () { openShareFor(GX.sheetItem); }, _state: GX
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
