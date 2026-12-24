@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20",
+ "generated_at": "2026-12-24",
  "title": "프라이멀모프 개체 프로필 · 스팟 정밀 분석 & 브리더 노트",
  "score_scale": "20점 만점 (소수점 1자리, 100점 환산 ÷ 5)",
  "note": "기준자 없는 사진 → 체급 평균 SVL 환산 추정치. 평점은 20점 만점(소수점 1자리, 100점 환산 ÷ 5). 유효 발색 유지율 = (딥잉크+칠리스팟)/(딥잉크+칠리스팟+오일·흐림). 3종 스팟 구분: 딥잉크(블랙)=내부가 짙고 균일(명도비≤0.40) / 칠리스팟(레드·적갈색 잉크)=별도 고가중 집계 / 오일·흐림=회색·올리브·연하게 번짐(가점 없음). 성체는 커런트 평점만 표기.",
@@ -755,6 +755,276 @@
    "gallery": [
     "../assets/crew_photos/p_ph_e802538f2bec.jpg"
    ]
+  },
+  "PM-CHAMKKAE": {
+   "id": "PM-CHAMKKAE",
+   "total": 114,
+   "sub3": 103,
+   "mm3to5": 11,
+   "mm5plus": 0,
+   "mm3plus": 11,
+   "deep_ink_3plus": 10,
+   "deep_ink_5plus": 0,
+   "chili_total": 0,
+   "chili_3to5": 0,
+   "chili_3plus": 0,
+   "chili_5plus": 0,
+   "oil_fade_3plus": 1,
+   "oil_fade_5plus": 0,
+   "red_3plus": 0,
+   "red_5plus": 0,
+   "coverage_pct": 8.1,
+   "big_coverage_pct": 2.59,
+   "ink_retention_pct": 77.2,
+   "current_score": 9.2,
+   "balance_short": "3mm↑ 11개 분포: 등 5 · 측복부·사지 6 · 꼬리 스팟 없음 · 머리 스팟 없음 · 측복부·사지 집",
+   "paleline_label": "페일라인(추정)",
+   "analyzed_at": "2026-12-24",
+   "reliable": true,
+   "size_class": "adult",
+   "potential_score": null,
+   "aliases": [
+    "PM-CHAMKKAE",
+    "참깨"
+   ],
+   "expert_comment": "크림과 페일 아이보리 베이스 위로 짙은 흑갈색 딥잉크 스팟이 촘촘하게 박힌 페일라인 슈퍼달마시안 성체 암컷입니다. 총 114개 스팟 중 3mm 이상 11개(딥잉크 10개), 유효 발색 유지율 77.2%, 체표 피복률 8.1%로 작은 잉크가 전신에 고르게 퍼져 있습니다. 2025-08-16 해칭·34g 성체이며 꼬리는 자절된 무미 체형으로, 등과 옆구리 라인을 따라 잉크가 안정적으로 이어집니다. 5mm 이상의 굵은 빅스팟은 없지만, 밝은 베이스와 차분한 잉크 대비가 매력적인 개체입니다.",
+   "expert_comment_en": "A paleline Super Dalmatian adult female with dark charcoal deep-ink spots scattered densely over a cream to pale-ivory base. Of 114 spots, 11 are 3 mm or larger (10 deep ink), with 77.2% color retention and 8.1% body coverage. Hatched 2025-08-16, 34 g adult, tailless (tail lost); the ink runs evenly along the back and flanks. No 5 mm-plus big spots, but the soft contrast of pale base and ink is appealing.",
+   "expert_comment_at": "2026-12-24",
+   "ratings": {
+    "big_spot": 1.0,
+    "density": 3.5,
+    "clarity": 4.0,
+    "balance": 3.0
+   },
+   "gallery": [
+    "../assets/specimens/PM-CHAMKKAE.jpg"
+   ],
+   "base_score": 16.0
+  },
+  "PM-DAMHWA10": {
+   "id": "PM-DAMHWA10",
+   "total": 104,
+   "sub3": 65,
+   "mm3to5": 27,
+   "mm5plus": 12,
+   "mm3plus": 39,
+   "deep_ink_3plus": 36,
+   "deep_ink_5plus": 12,
+   "chili_total": 3,
+   "chili_3to5": 0,
+   "chili_3plus": 0,
+   "chili_5plus": 0,
+   "oil_fade_3plus": 3,
+   "oil_fade_5plus": 0,
+   "red_3plus": 0,
+   "red_5plus": 0,
+   "coverage_pct": 10.4,
+   "big_coverage_pct": 8.69,
+   "ink_retention_pct": 70.2,
+   "current_score": 18.3,
+   "balance_short": "3mm↑ 39개 분포: 머리 1 · 목·어깨 7 · 등 6 · 측복부·사지 6 · 꼬리 19 · 전신 균형 ",
+   "paleline_label": "",
+   "analyzed_at": "2026-12-24",
+   "reliable": true,
+   "size_class": "adult",
+   "potential_score": null,
+   "aliases": [
+    "PM-DAMHWA10",
+    "담화.10"
+   ],
+   "expert_comment": "크림~페일 아이보리 베이스 위로 짙은 딥잉크 스팟이 또렷하게 박힌 페일라인 슈퍼달마시안입니다. 3mm 이상 딥잉크가 36개, 그중 5mm 이상의 굵은 스팟도 12개로 밀도와 볼륨을 모두 갖췄고, 유효 발색 유지율 70.2%·체표 피복률 10.4%, 머리부터 꼬리까지 고른 분포로 전신 밸런스가 뛰어납니다. 2025-03-24 해칭 성체이며, 잉키드 묵향(묵화×매화) × 담화 조합으로 나리와 한 배에서 나온 동배입니다. (성별 미구분 — 확인 전)",
+   "expert_comment_en": "A paleline Super Dalmatian with crisp deep-ink spots over a cream to pale-ivory base. 36 deep-ink spots of 3 mm or more, 12 of them 5 mm-plus, with 70.2% color retention and 10.4% coverage; an even head-to-tail distribution gives outstanding balance. Hatched 2025-03-24, adult, same clutch as Nari (Ink-Child line: Mukhyang x Damhwa). Sex unsexed.",
+   "expert_comment_at": "2026-12-24",
+   "ratings": {
+    "big_spot": 4.5,
+    "density": 3.5,
+    "clarity": 3.5,
+    "balance": 5.0
+   },
+   "gallery": [
+    "../assets/specimens/PM-DAMHWA10.jpg"
+   ],
+   "base_score": 17.0
+  },
+  "PM-MH251003": {
+   "id": "PM-MH251003",
+   "total": 59,
+   "sub3": 48,
+   "mm3to5": 9,
+   "mm5plus": 2,
+   "mm3plus": 11,
+   "deep_ink_3plus": 6,
+   "deep_ink_5plus": 1,
+   "chili_total": 0,
+   "chili_3to5": 0,
+   "chili_3plus": 0,
+   "chili_5plus": 0,
+   "oil_fade_3plus": 5,
+   "oil_fade_5plus": 1,
+   "red_3plus": 0,
+   "red_5plus": 0,
+   "coverage_pct": 4.75,
+   "big_coverage_pct": 2.88,
+   "ink_retention_pct": 44.1,
+   "current_score": 7.0,
+   "balance_short": "3mm↑ 11개 분포: 머리 2 · 목·어깨 1 · 등 2 · 측복부·사지 5 · 꼬리 1 · 전신 균형 양",
+   "paleline_label": "",
+   "analyzed_at": "2026-12-24",
+   "reliable": true,
+   "size_class": "adult",
+   "potential_score": null,
+   "aliases": [
+    "PM-MH251003",
+    "매직×홍삼 251003"
+   ],
+   "expert_comment": "선명한 오렌지~피치 베이스 위로 블랙 딥잉크 스팟이 흩어진 슈퍼달마시안 성체 암컷입니다. 총 59개 스팟 중 3mm 이상 11개(5mm 이상 2개), 체표 피복률 4.8%, 머리 끝부터 꼬리까지 전신에 고르게 퍼진 분포가 매력적입니다. 2025-10-03 해칭 성체입니다.",
+   "expert_comment_en": "A Super Dalmatian adult female on a vivid orange-to-peach base with scattered black deep-ink spots. Of 59 spots, 11 are 3 mm-plus (2 over 5 mm) with 4.8% coverage and an even head-to-tail spread. Hatched 2025-10-03.",
+   "expert_comment_at": "2026-12-24",
+   "ratings": {
+    "big_spot": 2.0,
+    "density": 2.5,
+    "clarity": 2.0,
+    "balance": 4.5
+   },
+   "gallery": [
+    "../assets/specimens/PM-MH251003.jpg"
+   ],
+   "base_score": 17.5
+  },
+  "PM-MH260112": {
+   "id": "PM-MH260112",
+   "total": 104,
+   "sub3": 86,
+   "mm3to5": 11,
+   "mm5plus": 7,
+   "mm3plus": 18,
+   "deep_ink_3plus": 6,
+   "deep_ink_5plus": 3,
+   "chili_total": 0,
+   "chili_3to5": 0,
+   "chili_3plus": 0,
+   "chili_5plus": 0,
+   "oil_fade_3plus": 12,
+   "oil_fade_5plus": 4,
+   "red_3plus": 0,
+   "red_5plus": 0,
+   "coverage_pct": 4.98,
+   "big_coverage_pct": 3.13,
+   "ink_retention_pct": 28.8,
+   "current_score": 7.7,
+   "balance_short": "3mm↑ 18개 분포: 머리 5 · 등 5 · 측복부·사지 1 · 꼬리 7 · 전신 균형 양호 · 여백 거의",
+   "paleline_label": "",
+   "analyzed_at": "2026-12-24",
+   "reliable": true,
+   "size_class": "subadult",
+   "potential_score": 5.2,
+   "aliases": [
+    "PM-MH260112",
+    "매직×홍삼 260112"
+   ],
+   "expert_comment": "스트로베리~핑크피치 베이스에 붉은 오렌지빛 도트와 블랙 딥잉크 스팟이 어우러진 슈퍼달마시안 아성체 암컷입니다. 3mm 이상 스팟이 18개(5mm 이상 7개), 체표 피복률 5.0%로 스팟이 촘촘하게 들어차 있고, 머리·등·꼬리에 고르게 분포합니다. 2026-01-12 해칭으로 25.10.03생 매직×홍삼의 동배 여동생입니다.",
+   "expert_comment_en": "A Super Dalmatian subadult female blending a strawberry-to-pink-peach base with reddish-orange dots and black deep-ink spots. 18 spots of 3 mm-plus (7 over 5 mm) at 5.0% coverage, spread evenly across head, back and tail. Hatched 2026-01-12, sibling of the 25.10.03 clutch.",
+   "expert_comment_at": "2026-12-24",
+   "ratings": {
+    "big_spot": 3.5,
+    "density": 3.5,
+    "clarity": 1.5,
+    "balance": 4.0
+   },
+   "gallery": [
+    "../assets/specimens/PM-MH260112.jpg"
+   ],
+   "base_score": 17.5
+  },
+  "PM-MD250818": {
+   "id": "PM-MD250818",
+   "total": 132,
+   "sub3": 111,
+   "mm3to5": 18,
+   "mm5plus": 3,
+   "mm3plus": 21,
+   "deep_ink_3plus": 12,
+   "deep_ink_5plus": 2,
+   "chili_total": 0,
+   "chili_3to5": 0,
+   "chili_3plus": 0,
+   "chili_5plus": 0,
+   "oil_fade_3plus": 9,
+   "oil_fade_5plus": 1,
+   "red_3plus": 0,
+   "red_5plus": 0,
+   "coverage_pct": 7.74,
+   "big_coverage_pct": 3.8,
+   "ink_retention_pct": 46.2,
+   "current_score": 10.2,
+   "balance_short": "3mm↑ 21개 분포: 머리 7 · 목·어깨 2 · 등 6 · 측복부·사지 1 · 꼬리 5 · 전신 균형 양",
+   "paleline_label": "",
+   "analyzed_at": "2026-12-24",
+   "reliable": true,
+   "size_class": "adult",
+   "potential_score": null,
+   "aliases": [
+    "PM-MD250818",
+    "매직×도트 250818"
+   ],
+   "expert_comment": "클린 페일 아이보리~화이트 베이스 위로 고밀도 딥잉크 스팟이 촘촘하게 박힌 슈퍼달마시안 성체 암컷입니다. 총 132개 스팟 중 3mm 이상 21개(5mm 이상 3개), 체표 피복률 7.7%, 머리 7·등 6·꼬리 5개로 머리부터 꼬리까지 고른 분포가 매력적입니다. 2025-08-18 해칭 성체이며, 라벨에 '슈퍼달마시안 F'로 표기된 개체입니다.",
+   "expert_comment_en": "A Super Dalmatian adult female with dense deep-ink spots over a clean pale-ivory to white base. Of 132 spots, 21 are 3 mm-plus (3 over 5 mm) at 7.7% coverage, spread evenly from head (7) to back (6) to tail (5). Hatched 2025-08-18.",
+   "expert_comment_at": "2026-12-24",
+   "ratings": {
+    "big_spot": 3.0,
+    "density": 4.0,
+    "clarity": 2.0,
+    "balance": 4.0
+   },
+   "gallery": [
+    "../assets/specimens/PM-MD250818.jpg"
+   ],
+   "base_score": 18.0
+  },
+  "PM-MMA251114": {
+   "id": "PM-MMA251114",
+   "total": 89,
+   "sub3": 59,
+   "mm3to5": 11,
+   "mm5plus": 19,
+   "mm3plus": 30,
+   "deep_ink_3plus": 24,
+   "deep_ink_5plus": 17,
+   "chili_total": 6,
+   "chili_3to5": 1,
+   "chili_3plus": 1,
+   "chili_5plus": 0,
+   "oil_fade_3plus": 5,
+   "oil_fade_5plus": 2,
+   "red_3plus": 1,
+   "red_5plus": 0,
+   "coverage_pct": 10.14,
+   "big_coverage_pct": 8.97,
+   "ink_retention_pct": 56.2,
+   "current_score": 17.5,
+   "balance_short": "3mm↑ 30개 분포: 머리 4 · 목·어깨 1 · 등 4 · 측복부·사지 7 · 꼬리 14 · 전신 균형 ",
+   "paleline_label": "",
+   "analyzed_at": "2026-12-24",
+   "reliable": true,
+   "size_class": "adult",
+   "potential_score": null,
+   "aliases": [
+    "PM-MMA251114",
+    "매직×MA 251114"
+   ],
+   "expert_comment": "클린 페일 아이보리 베이스 위로 초대형 딥잉크 빅스팟이 박힌 슈퍼달마시안 성체 암컷입니다. 총 89개 스팟 중 3mm 이상 30개, 그중 5mm 이상이 19개(딥잉크 17개)로 굵은 볼륨이 압도적이며, 체표 피복률 10.1%·유효 발색 유지율 56.2%입니다. 2025-11-14 해칭 성체입니다.",
+   "expert_comment_en": "A Super Dalmatian adult female with oversized deep-ink spots on a clean pale-ivory base. Of 89 spots, 30 are 3 mm-plus and 19 are 5 mm-plus (17 deep ink) - striking volume - at 10.1% coverage and 56.2% color retention. Hatched 2025-11-14.",
+   "expert_comment_at": "2026-12-24",
+   "ratings": {
+    "big_spot": 5.0,
+    "density": 3.5,
+    "clarity": 2.5,
+    "balance": 4.0
+   },
+   "gallery": [
+    "../assets/specimens/PM-MMA251114.jpg"
+   ],
+   "base_score": 17.0
   }
  }
 }

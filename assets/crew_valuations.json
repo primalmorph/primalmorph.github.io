@@ -450,6 +450,174 @@
    },
    "internal_comment": "트라이 모프 테스트 개체로 달마시안 잉크스팟 평가 대상은 아니며, 참고용 수치임을 먼저 밝혀 둡니다. 총 78개 스팟 중 3mm 이상 11개(5mm 이상 7개)가 칠리스팟 5개(5mm 이상 3개)·오일·흐림 6개이고 딥잉크는 없으며, 꼬리 6개를 중심으로 머리 2·등 1·측복부·사지 2개에 분포합니다. 혈통이 미기재된 일반 트라이 성체 수컷(35g)으로, 등록상 분양가 500만 원·분양 가능 상태이지만 추후 정리가 예정된 테스트 등록입니다. 따라서 커런트 7.8점(20점 만점)도 달마시안 기준으로 해석하지 말고 참고 지표로만 봐 주세요.",
    "internal_comment_at": "2026-12-20"
+  },
+  "PM-CHAMKKAE": {
+   "id": "PM-CHAMKKAE",
+   "aliases": [
+    "PM-CHAMKKAE",
+    "참깨"
+   ],
+   "value_estimate": {
+    "quick_sale": [
+     1200000,
+     1800000
+    ],
+    "consumer": [
+     2000000,
+     3200000
+    ],
+    "high_end": null,
+    "high_end_eligible": false,
+    "high_end_label": "",
+    "current_price": null,
+    "price_judgment": "미책정 (NFS)",
+    "basis": "페일라인(추정) 성체 암컷 34g · 무미(꼬리 자절) 감액 반영 · 커런트 9.2(3mm↑ 11개·5mm↑ 0개·유지율 77.2%) · 잔잔크레 과거 피들 등록가 1,000만 원(판매안함 전환) 대비 스팟 볼륨·무미 감액.",
+    "updated_at": "2026-12-24",
+    "currency": "KRW"
+   },
+   "internal_comment": "무미(꼬리 자절) 개체 — 꼬리 없는 체형이라 꼬리 영역 스팟 0, 등·측복부 기준 분포. 사진 노출이 밝아 명도비 0.40~0.50 경계 스팟을 딥잉크로 재분류(표준 명도비≤0.40 기준 커런트 4.9 / 재분류 후 9.2) · 3mm↑ 11개 전부 3~5mm(5mm↑ 0개)로 빅스팟 부족 · 체중 34g·해칭 2025-08-16 확정.",
+   "internal_comment_at": "2026-12-24"
+  },
+  "PM-DAMHWA10": {
+   "id": "PM-DAMHWA10",
+   "aliases": [
+    "PM-DAMHWA10",
+    "담화.10"
+   ],
+   "value_estimate": {
+    "quick_sale": [
+     2000000,
+     2800000
+    ],
+    "consumer": [
+     3500000,
+     5000000
+    ],
+    "high_end": [
+     5500000,
+     8000000
+    ],
+    "high_end_eligible": true,
+    "high_end_label": "조건부 하이엔드",
+    "current_price": null,
+    "price_judgment": "미책정 (NFS)",
+    "basis": "페일라인 확정 성체(미구분) · 묵향×담화(잉키드) · 나리 동배 · 커런트 18.3 · 3mm↑ 39개(5mm↑ 12개, 딥잉크 36)·유효율 70.2%.",
+    "updated_at": "2026-12-24",
+    "currency": "KRW"
+   },
+   "internal_comment": "미구분(unsexed) 성체 · 해칭 2025-03-24 · 13662 우측면 사진 기준(스팟 분포는 13649·13663 참고).",
+   "internal_comment_at": "2026-12-24"
+  },
+  "PM-MH251003": {
+   "id": "PM-MH251003",
+   "aliases": [
+    "PM-MH251003",
+    "매직×홍삼 251003"
+   ],
+   "value_estimate": {
+    "quick_sale": [
+     800000,
+     1200000
+    ],
+    "consumer": [
+     1500000,
+     2400000
+    ],
+    "high_end": null,
+    "high_end_eligible": false,
+    "high_end_label": "",
+    "current_price": null,
+    "price_judgment": "미책정 (NFS)",
+    "basis": "오렌지~피치 베이스 성체 암컷 · 보수 재산정 커런트 7.0(딥잉크 3mm↑ 6·5mm↑ 1·유효율 44.1%) · 부모/혈통 확인 전.",
+    "updated_at": "2026-12-24",
+    "currency": "KRW"
+   },
+   "internal_comment": "오렌지~피치 베이스라 자동 칠리 판정이 피부 패치를 칠리로 오분류(원 자동 커런트 14.3) → 칠리 제외·딥잉크 기준 보수적 재산정(커런트 7.0) · 13703 사진 기준 · 부 매직(달코롬 잉키×키위 추정) × 모 홍삼(우리 홍삼이 여부 확인 필요).",
+   "internal_comment_at": "2026-12-24"
+  },
+  "PM-MH260112": {
+   "id": "PM-MH260112",
+   "aliases": [
+    "PM-MH260112",
+    "매직×홍삼 260112"
+   ],
+   "value_estimate": {
+    "quick_sale": [
+     1000000,
+     1500000
+    ],
+    "consumer": [
+     1800000,
+     2800000
+    ],
+    "high_end": null,
+    "high_end_eligible": false,
+    "high_end_label": "",
+    "current_price": null,
+    "price_judgment": "미책정 (NFS)",
+    "basis": "스트로베리~핑크피치 베이스 아성체 암컷 · 보수 재산정 커런트 7.7·포텐셜 5.2(딥잉크 3mm↑ 6·5mm↑ 3·유효율 28.8%) · 성체급 여부 확인 전.",
+    "updated_at": "2026-12-24",
+    "currency": "KRW"
+   },
+   "internal_comment": "스트로베리~핑크피치 베이스라 자동 칠리 판정이 베이스 패치를 칠리로 오분류(원 자동 커런트 18.1) → 칠리 제외·딥잉크 기준 보수적 재산정(커런트 7.7) · 육안상 소형 레드/칠리 도트 일부 있음(수치 제외) · 아성체 80mm 가정 · 13665 사진 기준 · 사용자 \"다 성체야\" 확인으로 성체급 여부 최종 확인 필요.",
+   "internal_comment_at": "2026-12-24"
+  },
+  "PM-MD250818": {
+   "id": "PM-MD250818",
+   "aliases": [
+    "PM-MD250818",
+    "매직×도트 250818"
+   ],
+   "value_estimate": {
+    "quick_sale": [
+     1200000,
+     1800000
+    ],
+    "consumer": [
+     2000000,
+     3200000
+    ],
+    "high_end": null,
+    "high_end_eligible": false,
+    "high_end_label": "",
+    "current_price": null,
+    "price_judgment": "미책정 (NFS)",
+    "basis": "클린 페일 아이보리~화이트 베이스 성체 암컷 · 커런트 10.2(딥잉크 3mm↑ 12·5mm↑ 2·유효율 46.2%) · 라벨 \"슈퍼달마시안 F\".",
+    "updated_at": "2026-12-24",
+    "currency": "KRW"
+   },
+   "internal_comment": "라벨 모프 \"슈퍼달마시안 F\" · 13686 사진 기준 · 사진 반사로 일부 스팟이 오일·흐림으로 분류(유효율 46.2%) · 부 매직(달코롬 잉키×키위 추정) × 모 도트(우리 도트 여부 확인 필요).",
+   "internal_comment_at": "2026-12-24"
+  },
+  "PM-MMA251114": {
+   "id": "PM-MMA251114",
+   "aliases": [
+    "PM-MMA251114",
+    "매직×MA 251114"
+   ],
+   "value_estimate": {
+    "quick_sale": [
+     2000000,
+     2800000
+    ],
+    "consumer": [
+     3500000,
+     5200000
+    ],
+    "high_end": [
+     5500000,
+     8000000
+    ],
+    "high_end_eligible": true,
+    "high_end_label": "조건부 하이엔드",
+    "current_price": null,
+    "price_judgment": "미책정 (NFS)",
+    "basis": "클린 페일 아이보리 베이스 성체 암컷 · 커런트 17.5 · 5mm↑ 19개(딥잉크 17) · 유효율 56.2%.",
+    "updated_at": "2026-12-24",
+    "currency": "KRW"
+   },
+   "internal_comment": "라벨 모프 \"슈퍼달마시안\" · 초대형 빅스팟(5mm↑ 19개) · 13683 탑뷰 사진 기준 · 부 매직(달코롬 잉키×키위 추정) × 모 MA(개체 확인 필요).",
+   "internal_comment_at": "2026-12-24"
   }
  }
 }
